@@ -19,7 +19,7 @@ export const profile = {
   heroTagline:
     "Construindo soluções em backend e web enquanto aprendo, na prática, o que torna um sistema confiável.",
   aboutBio:
-    "Tenho 21 anos, sou natural de João Pessoa (PB) e curso o 6º período de Ciência da Computação na UNIPÊ, com previsão de conclusão em 2027. Tenho experiência com lógica de programação e linguagens como Java, TypeScript, Python, JavaScript e SQL, e busco constantemente aprofundar meus conhecimentos em desenvolvimento de software, análise de dados e cibersegurança. Atualmente venho estudando computação em nuvem com AWS. Estou engajado em aprender, desenvolver e me capacitar para solucionar problemas reais.",
+    "Tenho 21 anos, sou natural de João Pessoa (PB) e curso o 6º período de Ciência da Computação na UNIPÊ, com previsão de conclusão em 2027. Tenho experiência com lógica de programação e linguagens como Java, TypeScript, Python, JavaScript e SQL, e busco constantemente aprofundar meus conhecimentos em desenvolvimento de software. Atualmente venho estudando computação em nuvem com AWS. Estou engajado em aprender, desenvolver e me capacitar para solucionar problemas reais.",
   objective:
     "Busco crescer profissionalmente em um ambiente que incentive o aprendizado constante e o uso de tecnologias de ponta, aplicando minhas habilidades para agregar valor a times e negócios.",
   education: {
