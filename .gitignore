@@ -41,6 +41,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# backup de assets em alta resolução (não versionar/publicar)
+/.assets-original/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

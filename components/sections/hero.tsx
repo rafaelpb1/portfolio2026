@@ -102,14 +102,18 @@ export function Hero() {
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
           className="lg:col-span-5"
         >
-          <div className="relative mx-auto aspect-square w-full max-w-sm overflow-hidden rounded-3xl border border-border bg-muted shadow-sm">
+          <div
+            className="relative mx-auto aspect-square w-full max-w-sm select-none overflow-hidden rounded-3xl border border-border bg-muted shadow-sm [-webkit-touch-callout:none]"
+            onContextMenu={(event) => event.preventDefault()}
+          >
             <Image
               src={profile.photo}
               alt={`Foto de ${profile.name}`}
               fill
               priority
+              draggable={false}
               sizes="(min-width: 1024px) 384px, 320px"
-              className="object-cover object-[center_18%]"
+              className="object-cover object-[center_18%] [-webkit-user-drag:none]"
             />
           </div>
         </motion.div>
