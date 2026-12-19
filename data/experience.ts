@@ -12,20 +12,20 @@ export type ExperienceItem = {
 export const experience: ExperienceItem[] = [
   {
     type: "work",
-    title: "Estagiário de TI",
+    title: "Estagiário de desenvolvimento de software",
     organization: "Unimed João Pessoa",
     location: "João Pessoa, PB",
     period: "Desde dez/2025",
     current: true,
     description:
-      "Atuação em ambiente corporativo com foco em suporte, análise de requisitos e participação em desenvolvimento de soluções internas.",
+      "Desenvolvimento backend de sistemas internos da operadora, com Java e Spring Boot.",
     highlights: [
-      "Levantamento e documentação de requisitos de sistemas",
-      "Atendimento e resolução de chamados técnicos de baixa e média complexidade",
-      "Apoio em análise de regras de negócio e consultas em banco de dados via PL/SQL",
-      "Participação no desenvolvimento de Totem de Autoatendimento para identificação e pronto atendimento (PA)",
-      "Apoio em integrações entre múltiplos sistemas corporativos",
-      "Contato direto com arquitetura backend em Java utilizando Spring Framework",
+      "Totem de visitantes e acompanhantes (em produção): integrei o registro de fotos dos visitantes à base de dados, em conformidade com a LGPD",
+      "Totem do pronto atendimento (em implantação): integrei a consulta aos médicos de plantão e a geração e autorização de guias TISS via web service SOAP",
+      "Participação na equipe que conectou os totens ao sistema hospitalar, à liberação na catraca e à impressão de etiquetas",
+      "Levantamento e documentação de requisitos, com apoio na análise de regras de negócio",
+      "Consultas em Oracle com PL/SQL para apoiar o desenvolvimento e investigar problemas",
+      "Apoio em integrações entre sistemas legados e novos",
     ],
   },
   {

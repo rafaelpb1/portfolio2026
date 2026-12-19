@@ -5,28 +5,43 @@ export type SkillCategory = {
 
 export const skills: SkillCategory[] = [
   {
-    category: "Linguagens",
-    items: ["JavaScript", "TypeScript", "Java", "Python", "SQL"],
-  },
-  {
-    category: "Frameworks & Bibliotecas",
-    items: ["React", "Spring Boot", "Express", "Bootstrap"],
+    category: "Backend Java",
+    items: [
+      "Java 17/21",
+      "Spring Boot",
+      "Spring Security",
+      "Spring Data JPA",
+      "Hibernate",
+      "API REST",
+      "SOAP",
+      "JWT / OAuth2",
+      "Maven",
+      "JUnit / Mockito",
+    ],
   },
   {
     category: "Dados",
-    items: ["MySQL", "PostgreSQL", "Oracle Database", "JPA / Hibernate", "PL/SQL"],
+    items: ["Oracle Database", "PL/SQL", "PostgreSQL", "MySQL", "Prisma"],
   },
   {
-    category: "Ferramentas & Práticas",
+    category: "JavaScript & Frontend",
+    items: ["TypeScript", "JavaScript", "Node.js", "Express", "React", "Next.js", "Tailwind CSS"],
+  },
+  {
+    category: "Ferramentas & Cloud",
     items: [
       "Git / GitHub",
-      "DBeaver",
-      "Postman",
+      "Docker",
       "Swagger / OpenAPI",
+      "Postman",
+      "DBeaver",
       "Cypress",
-      "API REST",
-      "AWS (em estudo)",
+      "AWS (Lambda, S3 em projetos de prática)",
     ],
+  },
+  {
+    category: "IA no desenvolvimento",
+    items: ["Claude Code", "OpenAI Codex", "Cursor", "Context engineering (CLAUDE.md, skills)"],
   },
   {
     category: "Soft Skills",

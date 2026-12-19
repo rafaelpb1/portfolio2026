@@ -10,6 +10,23 @@ export type Project = {
 // Seleção curada por Rafael dos projetos mais representativos do seu percurso.
 export const projects: Project[] = [
   {
+    slug: "vehicle-sale",
+    title: "Vehicle Sale",
+    description:
+      "API REST para gestão de concessionária de veículos, com módulos de clientes, funcionários, veículos e vendas. Autenticação JWT com matriz de permissões por perfil (ADMIN/USER), máquina de estados para o ciclo de vida do veículo (AVAILABLE → SOLD), arquitetura em camadas com DTOs e MapStruct, e documentação via Swagger. Frontend em React em desenvolvimento.",
+    tech: [
+      "Java 17",
+      "Spring Boot 4",
+      "Spring Security",
+      "JWT",
+      "MapStruct",
+      "React 19",
+      "TypeScript",
+      "Swagger/OpenAPI",
+    ],
+    githubUrl: "https://github.com/rafaelpb1/vehiclesale",
+  },
+  {
     slug: "library-api",
     title: "Library API",
     description:
@@ -27,22 +44,22 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/rafaelpb1/libraryapi",
   },
   {
-    slug: "vehicle-sale",
-    title: "Vehicle Sale",
+    slug: "sistema-de-tarefas",
+    title: "Sistema de Tarefas",
     description:
-      "Sistema de gestão para concessionária de veículos, com módulos de clientes, funcionários, veículos e vendas. Autenticação JWT com matriz de permissões por perfil (ADMIN/USER) e máquina de estados para o ciclo de vida do veículo (AVAILABLE → SOLD). Frontend em React em desenvolvimento, consumindo a API REST documentada via Swagger.",
+      "Gerenciador de tarefas full stack, desenvolvido em equipe de 4 na faculdade. Fiquei com a autenticação JWT e o módulo de usuários no backend, a validação das rotas com Zod, a padronização do tratamento de erros, as telas de login e cadastro em React, a dockerização com Docker Compose e o deploy na Vercel.",
     tech: [
-      "Java 17",
-      "Spring Boot 4",
-      "Spring Security",
-      "JWT",
-      "React 19",
       "TypeScript",
-      "Vite",
-      "H2",
-      "Swagger/OpenAPI",
+      "Node.js",
+      "Express",
+      "Prisma",
+      "PostgreSQL",
+      "React",
+      "Zod",
+      "Docker",
     ],
-    githubUrl: "https://github.com/rafaelpb1/vehiclesale",
+    githubUrl: "https://github.com/bernardobbl/Api_Type_Tarefas",
+    demoUrl: "https://apitype-omega.vercel.app",
   },
   {
     slug: "aws-sqs-lab",
@@ -55,10 +72,9 @@ export const projects: Project[] = [
   {
     slug: "apuraqui",
     title: "ApurAqui",
-    // TODO: ajustar com a contribuição específica de Rafael no grupo antes de publicar.
     description:
-      "Aplicativo mobile de apoio ao eleitor brasileiro, com santinhos digitais, comparador de propostas, checklist de votação e dashboard de apuração. Design system próprio adaptado do GOV.BR-DS, com boa separação entre dados mockados e futura integração com API. Projeto em equipe de 5 pessoas para a disciplina de Desenvolvimento Mobile do UNIPÊ.",
-    tech: ["Flutter 3", "Dart 3", "Riverpod 3", "Drift (SQLite)"],
+      "Aplicativo mobile de apoio ao eleitor brasileiro, feito em equipe de 5 para a disciplina de Desenvolvimento Mobile do UNIPÊ. Fiquei principalmente com a interface: a tela de santinhos digitais, os estados padronizados de carregamento e erro com nova tentativa, a acessibilidade das telas de login e o login por telefone com validação de números brasileiros.",
+    tech: ["Flutter 3", "Dart 3", "Riverpod 3", "Firebase Auth", "Drift (SQLite)"],
     githubUrl: "https://github.com/Giyuulol/apuraqui",
   },
 ];

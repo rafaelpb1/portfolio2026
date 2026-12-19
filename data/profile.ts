@@ -1,6 +1,6 @@
 export const profile = {
   name: "Rafael Luna de Souza",
-  role: "Estudante de Ciência da Computação & Desenvolvedor",
+  role: "Desenvolvedor Backend Java",
   location: "João Pessoa, PB",
   photo: "/images/rafael-photo.jpg",
   cvUrl: "/cv/Rafael_Luna_De_Souza_CV.pdf",
@@ -17,11 +17,11 @@ export const profile = {
   },
   heroBadge: "Aberto a colaborações e novas oportunidades",
   heroTagline:
-    "Construindo soluções em backend e web enquanto aprendo, na prática, o que torna um sistema confiável.",
+    "Desenvolvo APIs e integrações com Java e Spring Boot. Hoje, na Unimed João Pessoa, trabalho nas integrações de totens de autoatendimento para pacientes e visitantes.",
   aboutBio:
-    "Tenho 21 anos, sou natural de João Pessoa (PB) e curso o 6º período de Ciência da Computação na UNIPÊ, com previsão de conclusão em 2027. Tenho experiência com lógica de programação e linguagens como Java, TypeScript, Python, JavaScript e SQL, e busco constantemente aprofundar meus conhecimentos em desenvolvimento de software. Atualmente venho estudando computação em nuvem com AWS. Estou engajado em aprender, desenvolver e me capacitar para solucionar problemas reais.",
+    "Tenho 21 anos, sou de João Pessoa (PB) e curso o 7º período de Ciência da Computação na UNIPÊ, com conclusão prevista para 2027. Sou estagiário de desenvolvimento de software na Unimed João Pessoa, onde faço parte da equipe que desenvolve, em Java e Spring Boot, dois totens de autoatendimento: um para visitantes, já em produção, e outro para o pronto atendimento, em implantação. Fora do estágio, desenvolvo projetos pessoais e acadêmicos com Spring Boot, Spring Security, PostgreSQL, Node.js e React.",
   objective:
-    "Busco crescer profissionalmente em um ambiente que incentive o aprendizado constante e o uso de tecnologias de ponta, aplicando minhas habilidades para agregar valor a times e negócios.",
+    "Uso IA no dia a dia do desenvolvimento, com Claude Code e Codex, e estudo para a certificação AWS Cloud Practitioner. Meu foco é crescer como desenvolvedor backend Java.",
   education: {
     institution: "UNIPÊ, Centro Universitário de João Pessoa",
     degree: "Bacharelado em Ciência da Computação",
@@ -29,11 +29,11 @@ export const profile = {
   },
   languages: [
     { name: "Português", level: "Nativo" },
-    { name: "Inglês", level: "Básico" },
+    { name: "Inglês", level: "Intermediário" },
     { name: "Espanhol", level: "Iniciante" },
   ],
   stats: [
     { label: "Repositórios públicos", value: "14+" },
-    { label: "Período atual", value: "6º" },
+    { label: "Período atual", value: "7º" },
   ],
 } as const;
