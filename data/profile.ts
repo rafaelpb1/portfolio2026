@@ -1,6 +1,6 @@
 export const profile = {
   name: "Rafael Luna de Souza",
-  role: "Desenvolvedor Backend Java",
+  role: "Desenvolvedor Full Stack",
   location: "João Pessoa, PB",
   photo: "/images/rafael-photo.jpg",
   cvUrl: "/cv/Rafael_Luna_De_Souza_CV.pdf",
@@ -17,11 +17,11 @@ export const profile = {
   },
   heroBadge: "Aberto a colaborações e novas oportunidades",
   heroTagline:
-    "Desenvolvo APIs e integrações com Java e Spring Boot. Hoje, na Unimed João Pessoa, trabalho nas integrações de totens de autoatendimento para pacientes e visitantes.",
+    "Desenvolvo aplicações web de ponta a ponta, com Java e Spring Boot no backend e React e TypeScript no frontend. Hoje, na Unimed João Pessoa, trabalho nas integrações de totens de autoatendimento para pacientes e visitantes.",
   aboutBio:
     "Tenho 21 anos, sou de João Pessoa (PB) e curso o 7º período de Ciência da Computação na UNIPÊ, com conclusão prevista para 2027. Sou estagiário de desenvolvimento de software na Unimed João Pessoa, onde faço parte da equipe que desenvolve, em Java e Spring Boot, dois totens de autoatendimento: um para visitantes, já em produção, e outro para o pronto atendimento, em implantação. Fora do estágio, desenvolvo projetos pessoais e acadêmicos com Spring Boot, Spring Security, PostgreSQL, Node.js e React.",
   objective:
-    "Uso IA no dia a dia do desenvolvimento, com Claude Code e Codex, e estudo para a certificação AWS Cloud Practitioner. Meu foco é crescer como desenvolvedor backend Java.",
+    "Uso IA no dia a dia do desenvolvimento, com Claude Code e Codex, e estudo para a certificação AWS Cloud Practitioner. Meu foco é crescer como desenvolvedor full stack, com base forte em Java.",
   education: {
     institution: "UNIPÊ, Centro Universitário de João Pessoa",
     degree: "Bacharelado em Ciência da Computação",
